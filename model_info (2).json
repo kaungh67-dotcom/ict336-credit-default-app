@@ -1,0 +1,54 @@
+{
+  "model": "Random Forest (Setup B: PAY categorical, SEX included)",
+  "target": "default (1 = default next month)",
+  "features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "best_params": {
+    "model__min_samples_leaf": 5,
+    "model__n_estimators": 100
+  },
+  "cv_f1_best": 0.5469,
+  "test_scores": {
+    "f1": 0.5318,
+    "precision": 0.5344,
+    "recall": 0.5291,
+    "roc_auc": 0.7734
+  },
+  "baseline_cv_f1": 0.2138890854951639,
+  "success_criterion": "test F1 >= 0.48 and >= 20% above baseline",
+  "threshold": 0.5,
+  "n_train": 23997,
+  "n_test": 6003,
+  "random_state": 42,
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  },
+  "data_source": "Yeh, I-C. (2016). Default of Credit Card Clients. UCI ML Repository, CC BY 4.0, https://doi.org/10.24432/C55S3H"
+}
