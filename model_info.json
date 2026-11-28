@@ -1,0 +1,106 @@
+{
+  "model_name": "Random Forest (Variant C: categorical PAY, without SEX)",
+  "best_params": {
+    "model__max_depth": 14,
+    "model__min_samples_leaf": 10
+  },
+  "best_cv_f1": 0.546,
+  "decision_threshold": 0.51,
+  "risk_bands": {
+    "low_max": 0.35,
+    "medium_max": 0.51
+  },
+  "features": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "test_metrics": {
+    "f1": 0.532,
+    "precision": 0.504,
+    "recall": 0.565,
+    "roc_auc": 0.772,
+    "dummy_f1": 0.217,
+    "relative_gain_pct": 145.6
+  },
+  "top_3_drivers": [
+    {
+      "feature": "PAY_0",
+      "importance": 0.0779
+    },
+    {
+      "feature": "PAY_2",
+      "importance": 0.0157
+    },
+    {
+      "feature": "PAY_AMT1",
+      "importance": 0.0119
+    }
+  ],
+  "fairness_sex": [
+    {
+      "group": "1",
+      "n": 2425,
+      "recall": 0.572,
+      "fpr": 0.181
+    },
+    {
+      "group": "2",
+      "n": 3578,
+      "recall": 0.559,
+      "fpr": 0.141
+    }
+  ],
+  "fairness_age": [
+    {
+      "group": "21-29",
+      "n": 1924,
+      "recall": 0.592,
+      "fpr": 0.178
+    },
+    {
+      "group": "30-39",
+      "n": 2225,
+      "recall": 0.517,
+      "fpr": 0.146
+    },
+    {
+      "group": "40-49",
+      "n": 1318,
+      "recall": 0.562,
+      "fpr": 0.137
+    },
+    {
+      "group": "50-59",
+      "n": 473,
+      "recall": 0.644,
+      "fpr": 0.169
+    },
+    {
+      "group": "60+",
+      "n": 63,
+      "recall": 0.812,
+      "fpr": 0.234
+    }
+  ],
+  "python_version": "3.13.18"
+}
