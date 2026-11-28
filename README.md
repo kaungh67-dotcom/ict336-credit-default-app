@@ -1,11 +1,11 @@
 # ICT336 Credit Card Default Risk Assessment (Group 404)
 
-Streamlit web prototype predicting next-month credit card default risk using a tuned Random Forest pipeline (Variant C: categorical repayment history, `SEX` excluded).
+Streamlit web prototype predicting next-month credit card default risk using a tuned Random Forest pipeline (Setup B: PAY categorical, SEX included).
 
 ## Files
 - `app.py` — Streamlit web interface (stateless; no inputs stored)
-- `model_pipeline.joblib` — Trained scikit-learn preprocessing + Random Forest pipeline
-- `model_info.json` — Final hold-out test metrics, decision threshold, top 3 drivers, and fairness audit
+- `model.joblib` — Trained scikit-learn preprocessing + Random Forest pipeline
+- `model_info.json` — Final hold-out test metrics, decision threshold, feature list, and package versions
 - `requirements.txt` — Exact Python package versions from the Colab training run
 
 ## Data & Limitations
